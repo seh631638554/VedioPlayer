@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ClassNet.dir/ClassNet/Socket.cpp.o CMakeFiles/ClassNet.dir/ClassNet/main.cpp.o -o ../bin/ClassNet 
