@@ -1,6 +1,6 @@
-#include <Function.h>
+// #include <Function.h>
 #include <memory>
-#include<functional>
+#include <functional>
 enum EventType
 {
 	EVENT_NONE   = 0,
